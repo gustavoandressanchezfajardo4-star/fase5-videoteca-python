@@ -9,7 +9,7 @@ Programa en Python que cuenta cuántos títulos de un catálogo cumplen a la vez
 - Calificación mayor o igual a un umbral (8.0).
 - Año de lanzamiento mayor o igual a un año límite (2010).
 
-El catálogo es una matriz con el formato [Titulo, Año, Calificación, Género] y 8 títulos.
+El catálogo es una matriz con el formato [Título, Año, Calificación, Género] y 8 títulos.
 
 ## Estructuras usadas
 Matriz (lista de listas), función `contar_titulos`, ciclo `for` y condicional con el operador `and`.
@@ -21,4 +21,4 @@ Matriz (lista de listas), función `contar_titulos`, ciclo `for` y condicional c
 Con los datos de ejemplo, el programa muestra que **5** títulos cumplen ambos criterios.
 
 ## Autor
-Gustavo Andres Sanchez Fajardo
+Gustavo Andres Sanchez Fajardo 

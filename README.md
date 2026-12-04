@@ -12,7 +12,7 @@ Programa en Python que cuenta cuántos títulos de un catálogo cumplen a la vez
 El catálogo es una matriz con el formato [Título, Año, Calificación, Género] y 8 títulos.
 
 ## Estructuras usadas
-Matriz (lista de listas), función `contar títulos`, ciclo `for` y condicional con el operador `and`.
+Matriz (lista de listas), función `contar titulos`, ciclo `for` y condicional con el operador `and`.
 
 ## Cómo ejecutarlo
     python videoteca.py
@@ -21,4 +21,4 @@ Matriz (lista de listas), función `contar títulos`, ciclo `for` y condicional 
 Con los datos de ejemplo, el programa muestra que **5** títulos cumplen ambos criterios.
 
 ## Autor
-Tu nombre completo
+Gustavo Andres Sanchez Fajardo
